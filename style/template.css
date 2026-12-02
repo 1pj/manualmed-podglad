@@ -85,3 +85,12 @@ body { margin: 0; padding: 0; text-align: left; height: 100%; }
 		#imStickyBarObjects { position: relative; height: 60px; }
 	
 }
+
+/* Current page in the header, sticky bar and expanded mobile menu. */
+.label-wrapper a.label[aria-current="page"] {
+  background: #123f65 !important;
+  color: #fff !important;
+  font-weight: 700 !important;
+  text-decoration: underline !important;
+  text-underline-offset: .2em;
+}
