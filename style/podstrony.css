@@ -1,0 +1,49 @@
+/* One content column for headings and copy inside the exported page grid. */
+#imContent .mm-section {
+  padding: clamp(16px, 2.5vw, 32px) clamp(18px, 4vw, 48px);
+}
+#imContent .mm-section > [id^="imTextObject_"] {
+  width: 100%;
+  max-width: 880px;
+  padding: 0;
+  justify-self: center;
+}
+#imContent .mm-section .text-inner {
+  text-align: left;
+}
+#imContent .mm-section .text-inner h1,
+#imContent .mm-section .text-inner h2 {
+  font-family: 'Josefin Sans', Arial, sans-serif;
+  text-align: left;
+  font-weight: 600;
+  line-height: 1.18;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+#imContent .mm-section .text-inner h1 { font-size: clamp(30px, 4vw, 48px); }
+#imContent .mm-section .text-inner h2 { font-size: clamp(23px, 2.6vw, 32px); }
+#imContent .mm-section .text-inner p {
+  margin: .65em 0 0;
+  line-height: 1.6;
+  text-align: left;
+}
+#imContent .mm-section .text-inner p:first-child { margin-top: 0; }
+#imContent .mm-section .text-inner p + h2,
+#imContent .mm-section article h2 { margin-top: 1.35em; }
+#imContent .mm-section article h2 { margin-bottom: .45em; }
+#imContent .mm-intro { grid-column: 2 / -2; padding-block: clamp(36px, 8vw, 96px); }
+#imContent .mm-intro .text-inner .imHeading5 {
+  margin-top: .5em;
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.35;
+}
+#imContent .mm-intro > [id^="imCellStyleGraphics_"] { background: transparent; }
+#imContent .mm-intro .text-inner h1,
+#imContent .mm-intro .text-inner .imHeading5 {
+  color: #fff;
+  text-shadow: -1px -1px 1px #132331, 1px -1px 1px #132331,
+               -1px 1px 1px #132331, 1px 1px 1px #132331;
+}
+#imContent .mm-band .text-inner p,
+#imContent .mm-band .text-inner a { color: #fff; }
+#imContent .mm-band .text-inner a { background-color: transparent; text-decoration: underline; font-weight: bold; }
