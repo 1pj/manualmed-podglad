@@ -107,10 +107,10 @@
 #imContent .mm.mm-lead { max-width: none; margin: 0; padding: 0; }
 #imContent .mm-lead .hero {
   border-radius: 0;
-  padding-inline: max(clamp(20px, 4vw, 56px), calc((100% - 1060px) / 2));
+  padding-inline: var(--banner-inset);
 }
 #imContent .therapy-banner > div {
-  padding-inline-start: max(clamp(20px, 4vw, 56px), calc((100% - 1060px) / 2));
+  padding-inline-start: var(--banner-inset);
 }
 #imContent:has(.therapy-banner) > #imCell_1 { grid-row: 2; }
 
@@ -151,3 +151,6 @@
 }
 #pluginAppObj_5_30 iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; }
 #imContent.contact-page #imCell_14 { align-content: center; }
+#imContent { --banner-inset: max(clamp(20px, 4vw, 56px), calc((100% - 1060px) / 2)); }
+#imContent.original-layout .mm-intro { padding-inline: var(--banner-inset); }
+#imContent.original-layout .mm-intro > [id^="imTextObject_"] { justify-self: start; }
