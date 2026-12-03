@@ -1,3 +1,16 @@
+#imContent {display:block;min-width:0}
+.mm {max-width:1060px;margin:auto;padding:16px;color:#213e4d;font:17px/1.65 Arial,sans-serif;text-align:left}
+.mm section {padding:clamp(20px,4vw,48px);border-bottom:1px solid #d5e0e5;background:white}
+.mm h1,.mm h2 {font-family:inherit;font-weight:700;line-height:1.16;color:inherit;text-align:left}
+.mm h1 {font-size:clamp(29px,4vw,50px);max-width:25ch}
+.mm h2 {font-size:clamp(23px,3vw,32px)}
+.mm p {margin:1em 0;max-width:76ch}
+.mm .cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px;background:#edf3f6;padding:12px}
+.mm summary {cursor:pointer;color:#115577;font-weight:bold;padding:10px 0}
+.mm ul {padding-left:1.6em;list-style:disc}
+#imContent .mm .cta {display:inline-block;background:#17577a;color:white;padding:10px 16px;border-radius:4px;text-decoration:none;margin:4px 0}
+#imContent .mm .hero .cta {background:white;color:#174663}
+#imContent #imCell_28 {max-width:1030px;margin:auto}
 #imPage { grid-template-rows: auto auto 200px; }
 #imPage #imHeader {
   position: sticky; top: 0; z-index: 20; height: auto;
@@ -111,3 +124,17 @@
   padding-inline-start: max(clamp(20px, 4vw, 56px), calc((100% - 1060px) / 2));
 }
 #imContent:has(.therapy-banner) > #imCell_1 { grid-row: 2; }
+/* Common typeface for page copy, navigation and generated form controls. */
+#imPage, #imPage :where(h1,h2,h3,h4,p,div,span,a,li,label,input,button,select,textarea,strong,summary,article) {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+.mm .service-photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+#imContent .service-photos > [id^="imCell_"] { grid-area: auto; padding: 0; min-width: 0; }
+.service-photos .imPageRow { display: none; }
+.mm .service-photos img { max-width: 100%; }
+.mm article h2 { margin: 1.4em 0 .45em; }
+#imContent .mm .cards section { min-width: 0; }
+#imContent .mm iframe { max-width: 100%; }
+@media (max-width:600px) {
+  .mm .service-photos { grid-template-columns: 1fr; }
+}
