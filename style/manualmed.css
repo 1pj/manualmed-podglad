@@ -48,10 +48,10 @@
 #imContent .mm-intro .text-inner .imHeading5,
 #imContent .privacy-intro h1 { color: white; text-shadow: none; max-width: 24ch; }
 #imContent .mm .hero p { max-width: 55ch; }
-#imContent .imPageRow:has(+ .mm-intro) { visibility: hidden; overflow: hidden; }
-#imContent .imPageRow:has(+ .mm-intro) > div { display: none; }
+#imContent:not(.original-layout) .imPageRow:has(+ .mm-intro) { visibility: hidden; overflow: hidden; }
+#imContent:not(.original-layout) .imPageRow:has(+ .mm-intro) > div { display: none; }
 #imContent .mm-band { background: #126568; }
-#imContent .mm-section:not(.mm-intro):not(.mm-band) .text-inner {
+#imContent:not(.original-layout) .mm-section:not(.mm-intro):not(.mm-band) .text-inner {
   background: white; color: #193e40;
   border-top: 2px solid #a6cfca;
   padding-block: clamp(16px,2vw,28px);
@@ -131,3 +131,12 @@
     box-shadow: 0 8px 16px #10494a24;
   }
 }
+
+#imContent.original-layout .mm-intro {
+  grid-column: 1 / -1;
+  margin: 0;
+  border-radius: 0;
+  background-position: center;
+  background-size: cover;
+}
+#imContent.original-layout #imPageRowGraphics_1 { background-image: none; }
