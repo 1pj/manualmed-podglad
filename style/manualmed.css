@@ -63,10 +63,10 @@
 
 #imContent .therapy-banner {
   position: relative; isolation: isolate; overflow: hidden;
-  grid-column: 2 / -2; grid-row: 1;
-  margin: clamp(12px, 2vw, 24px);
+  grid-column: 1 / -1; grid-row: 1;
+  margin: 0;
   min-height: clamp(230px, 26vw, 350px);
-  border-radius: 16px; background: #10494a; color: white;
+  border-radius: 0; background: #10494a; color: white;
   display: grid; align-items: center; text-align: left;
 }
 .therapy-banner img {
@@ -101,3 +101,13 @@
   .brandbar nav { order: 1; width: 100%; margin: 0; justify-content: space-between; gap: 0; }
   #imHeader .brandbar nav a { padding: 10px 7px; font-size: 15px; }
 }
+
+#imContent .mm.mm-lead { max-width: none; margin: 0; padding: 0; }
+#imContent .mm-lead .hero {
+  border-radius: 0;
+  padding-inline: max(clamp(20px, 4vw, 56px), calc((100% - 1060px) / 2));
+}
+#imContent .therapy-banner > div {
+  padding-inline-start: max(clamp(20px, 4vw, 56px), calc((100% - 1060px) / 2));
+}
+#imContent:has(.therapy-banner) > #imCell_1 { grid-row: 2; }
