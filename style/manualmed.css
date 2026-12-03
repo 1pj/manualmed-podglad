@@ -50,6 +50,7 @@
 #imContent .mm .hero p { max-width: 55ch; }
 #imContent:not(.original-layout) .imPageRow:has(+ .mm-intro) { visibility: hidden; overflow: hidden; }
 #imContent:not(.original-layout) .imPageRow:has(+ .mm-intro) > div { display: none; }
+#imContent .imPageRow:has(+ .mm-band) [id^="imPageRowGraphics_"],
 #imContent .mm-band { background: #126568; }
 #imContent:not(.original-layout) .mm-section:not(.mm-intro):not(.mm-band) .text-inner {
   background: white; color: #193e40;
@@ -140,7 +141,7 @@
   background-size: cover;
 }
 #imContent.original-layout #imPageRowGraphics_1 { background-image: none; }
-#imContent.contact-page #imPageRowGraphics_2 { background: #126568; }
+
 #imContent.contact-page #imPageRowGraphics_3 { background: #f3f8f7; }
 #imContent.contact-page #imCell_30 { min-height: clamp(240px, 30vw, 360px); }
 #imContent.contact-page #pluginAppObj_5_30 {
