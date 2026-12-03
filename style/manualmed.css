@@ -138,3 +138,7 @@
 @media (max-width:600px) {
   .mm .service-photos { grid-template-columns: 1fr; }
 }
+#imContent .service-photos { overflow: hidden; }
+#imContent .service-photos > [id^="imCell_"] > [id^="imObjectImage_"],
+#imContent .service-photos [id$="_container"] { width: 100%; max-width: 100%; }
+#imContent .service-photos img { display: block; width: 100%; height: auto; }
