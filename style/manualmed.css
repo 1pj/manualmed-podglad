@@ -60,7 +60,36 @@
 #imContent .mm-section .text-inner h2 { color: #154e50; }
 #imContent .mm-section:not(.mm-band) .text-inner a { color: #086466; }
 #imContent .privacy-intro { margin: 0 0 2rem; }
+
+#imContent .therapy-banner {
+  position: relative; isolation: isolate; overflow: hidden;
+  grid-column: 2 / -2; grid-row: 1;
+  margin: clamp(12px, 2vw, 24px);
+  min-height: clamp(230px, 26vw, 350px);
+  border-radius: 16px; background: #10494a; color: white;
+  display: grid; align-items: center; text-align: left;
+}
+.therapy-banner img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center 54%; z-index: -2;
+}
+.therapy-banner::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(90deg, #063c40f2, #073e40dd 38%, transparent 76%);
+}
+#imContent .therapy-banner > div { padding: clamp(20px, 4vw, 56px); max-width: 46%; }
+#imContent .therapy-banner h1 {
+  font: 650 clamp(30px, 4vw, 54px)/1.08 'Josefin Sans', Arial, sans-serif;
+  color: white; text-align: left; margin: 0;
+}
+#imContent .therapy-banner p { font: 500 clamp(16px, 2vw, 22px)/1.4 Arial,sans-serif; margin: .65em 0 0; color: white; }
+#imContent:has(.therapy-banner) .mm-section:not(.mm-band) .text-inner {
+  box-sizing: border-box; padding: clamp(20px, 3vw, 36px);
+  border: 1px solid #cce2de; border-radius: 14px; background: #f7fbfa;
+}
 @media (max-width: 760px) {
+  #imContent .therapy-banner > div { max-width: 75%; }
+  .therapy-banner::before { background: linear-gradient(90deg, #053b3ded, #073e40c9 62%, #073e4033); }
   #imContent .mm .hero,
   #imContent .mm-section.mm-intro,
   #imContent .privacy-intro {
