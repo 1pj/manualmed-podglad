@@ -1,0 +1,37 @@
+#imPage { grid-template-rows: auto auto 200px; }
+#imPage #imHeader {
+  position: sticky; top: 0; z-index: 20; height: auto;
+  background: linear-gradient(105deg, white 30%, #edf7f6);
+  border-bottom: 1px solid #bee0dc;
+}
+.brandbar {
+  max-width: 1100px; margin: auto; padding: 10px 24px;
+  display: flex; align-items: center; gap: clamp(16px,3vw,48px);
+  font: 600 16px/1.3 Arial, sans-serif;
+}
+.brandmark { display: block; width: 180px; height: 88px; position: relative; overflow: hidden; mix-blend-mode: multiply; }
+.brandmark img { position: absolute; width: 120%; height: auto; max-width: none; left: 50%; top: 50%; transform: translate(-50%,-50%); }
+.brandbar nav { display: flex; justify-content: center; gap: 5px; margin-left: auto; }
+#imHeader .brandbar nav a, #imHeader .brandphone {
+  padding: 12px 15px; border-radius: 6px; color: #174b4d;
+  text-decoration: none; white-space: nowrap;
+}
+#imHeader .brandbar nav a:is(:hover,[aria-current="page"]), #imHeader .brandphone {
+  background: #086466; color: white;
+}
+.brandbar a:focus-visible { outline: 3px solid #08797b; outline-offset: 3px; }
+#imContent .mm { color: #193e40; }
+#imContent .mm .hero { border-radius: 16px; background-color: #10494a; background-image: linear-gradient(95deg,rgba(8,50,53,.98),rgba(8,58,60,.79)),url('../images/354051655_690140893125130_7854802603006021552_n.jpg'); }
+#imContent .mm .cards { background: #e8f3f1; }
+#imContent .mm .cards section { border-radius: 10px; }
+#imContent .mm .cta { background: #086466; color: white; }
+#imContent .mm .hero .cta { background: white; color: #105455; }
+#imContent .mm summary { color: #086466; }
+#imContent .mm-section h2 { color: #164c4e; }
+#imPage #imFooter { background-color: #e9f4f2; }
+@media (max-width: 760px) {
+  .brandbar { flex-wrap: wrap; justify-content: space-between; gap: 0; padding: 4px 12px 8px; }
+  .brandmark { width: 126px; height: 64px; }
+  .brandbar nav { order: 1; width: 100%; margin: 0; justify-content: space-between; gap: 0; }
+  #imHeader .brandbar nav a { padding: 10px 7px; font-size: 15px; }
+}
