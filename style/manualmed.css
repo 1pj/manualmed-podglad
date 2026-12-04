@@ -175,3 +175,31 @@
 @media (max-width: 760px) {
   #imContent .therapy-banner > div { max-width: none; }
 }
+
+#imContent .practice-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  grid-template-areas: "lead method" "phone method";
+  gap: 20px clamp(24px, 4vw, 56px);
+  align-items: start;
+  background: #f0f7f6;
+  border: 1px solid #c9e0dc;
+  border-radius: 14px;
+}
+#imContent .practice-intro p { margin: 0; }
+.practice-intro .practice-lead {
+  grid-area: lead; color: #174e50;
+  font-size: clamp(20px, 1.7vw, 24px); line-height: 1.45;
+}
+.practice-intro .practice-method {
+  grid-area: method; border-inline-start: 1px solid #b7d5d0;
+  padding-inline-start: clamp(24px, 3vw, 40px);
+}
+#imContent .practice-intro .cta {
+  grid-area: phone; justify-self: start; margin: 0;
+  border-radius: 6px; font-weight: 600;
+}
+@media (max-width: 760px) {
+  #imContent .practice-intro { grid-template-columns: 1fr; grid-template-areas: "lead" "method" "phone"; gap: 16px; }
+  .practice-intro .practice-method { border: 0; padding: 0; }
+}
