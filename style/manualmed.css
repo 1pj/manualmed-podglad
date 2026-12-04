@@ -154,3 +154,9 @@
 #imContent { --banner-inset: max(clamp(20px, 4vw, 56px), calc((100% - 1060px) / 2)); }
 #imContent.original-layout .mm-intro { padding-inline: var(--banner-inset); }
 #imContent.original-layout .mm-intro > [id^="imTextObject_"] { justify-self: start; }
+@media screen {
+  #imPageExtContainer {
+    max-width: 1600px;
+    margin-inline: auto;
+  }
+}
