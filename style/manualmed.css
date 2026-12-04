@@ -34,7 +34,7 @@
 #imContent .mm-section.mm-intro,
 #imContent .privacy-intro {
 
-  background: var(--shade), url('../images/manualmed-terapia.png') center 53% / cover no-repeat;
+  background: var(--shade), url('../images/manualmed-terapia.webp') center 53% / cover no-repeat;
   background-color: #10494a;
   color: white;
   border-radius: 16px;
