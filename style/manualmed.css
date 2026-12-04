@@ -175,8 +175,3 @@
 @media (max-width: 760px) {
   #imContent .therapy-banner > div { max-width: none; }
 }
-#imContent .therapy-banner {
-  align-content: start;
-  padding-top: clamp(26px, 4vw, 64px);
-}
-#imContent .therapy-banner > div { padding-block-start: 0; }
