@@ -85,7 +85,7 @@
   color: white; text-align: left; margin: 0;
 }
 #imContent .therapy-banner p { font: 500 clamp(16px, 2vw, 22px)/1.4 Arial,sans-serif; margin: .65em 0 0; color: white; }
-#imContent:has(.therapy-banner) .mm-section:not(.mm-band) .text-inner {
+#imContent:not(.original-layout):has(.therapy-banner) .mm-section:not(.mm-band) .text-inner {
   box-sizing: border-box; padding: clamp(20px, 3vw, 36px);
   border: 1px solid #cce2de; border-radius: 14px; background: #f7fbfa;
 }
@@ -175,3 +175,8 @@
 @media (max-width: 760px) {
   #imContent .therapy-banner > div { max-width: none; }
 }
+#imContent .therapy-banner {
+  align-content: start;
+  padding-top: clamp(26px, 4vw, 64px);
+}
+#imContent .therapy-banner > div { padding-block-start: 0; }
