@@ -160,3 +160,18 @@
     margin-inline: auto;
   }
 }
+/* Reserve the same photo area before images and fonts finish loading. */
+#imContent .therapy-banner,
+#imContent.original-layout .mm-intro {
+  box-sizing: border-box;
+  min-height: clamp(250px, 26vw, 350px);
+  padding-block: 0;
+  align-content: center;
+}
+#imContent .therapy-banner > div {
+  padding-block: 16px;
+  max-width: min(74%, 740px);
+}
+@media (max-width: 760px) {
+  #imContent .therapy-banner > div { max-width: none; }
+}
